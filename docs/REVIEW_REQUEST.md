@@ -3,7 +3,7 @@
 
 Copyright © 2026 RetroBones (this document).
 
-Review `RetroBones/3DSux-Linux` strictly as a **private, pre-beta, documentation-only release-staging repo**. Do not change its visibility or publish binaries. Source of technical evidence: `RetroBones/3DSux`, branch `feature/pica200-mesa-driver`, and pinned upstream commits in `UPSTREAMS.md`.
+Review `RetroBones/3DSux-Linux` strictly as a **private, pre-beta, documentation-only release-staging repo**. The source-of-truth development repository is also currently **private**; request authorized access or a sanitized source export if required rather than assuming public links are readable. Do not change its visibility or publish binaries. Source of technical evidence: `RetroBones/3DSux`, branch `feature/pica200-mesa-driver`, and pinned upstream commits in `UPSTREAMS.md`.
 
 ## Review work
 
