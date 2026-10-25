@@ -12,6 +12,7 @@ Copyright © 2026 RetroBones (this document).
 - [ ] Resolve the GPU memory lifetime and submission safety gate and physically test the beta candidate, without promoting host PASS to hardware PASS.
 - [ ] Build the release image reproducibly from known versions with a firmware-free redistributable component set.
 - [ ] Produce installed XBPS manifest, transitive source and license inventory, corresponding sources/build scripts, and required complete license/attribution notices.
+- [ ] **Export release-corresponding code, patches and scripts from the PRIVATE development repo** to a source location that satisfies every distributed component's license; private GitHub links alone are insufficient for public binary recipients.
 - [ ] Check for Nintendo firmware, NAND, wireless firmware, encryption keys, Wi-Fi credentials, SSH private keys, local captures, device IDs, proprietary disassembly and other private material.
 - [ ] Complete safe installation, boot configuration, backups, rollback, recovery and known-limitations documentation.
 - [ ] Verify known-good Nintendo original boot and 3DSux/Linux fallback on actual RED-001 after candidate installation.
