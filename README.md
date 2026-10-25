@@ -1,3 +1,6 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<!-- Copyright 2026 RetroBones (this README only) -->
+
 # 3DSux-Linux
 
 **Native Void Linux for the New Nintendo 3DS XL (RED-001)**
