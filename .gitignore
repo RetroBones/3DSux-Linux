@@ -1,0 +1,38 @@
+# No upstream sources/build products or firmware in the publication staging repo.
+upstream/
+artifacts/
+build/
+out/
+*.img
+*.img.xz
+*.iso
+*.bin
+*.firm
+*.elf
+*.ko
+*.so
+*.o
+*.cpio
+*.cpio.gz
+*.dtb
+*.zImage
+*.tar
+*.tar.gz
+*.tar.xz
+*.zip
+*.7z
+*.key
+*.pem
+*.p12
+*.pfx
+.env
+.env.*
+3DSux-local/
+captures/
+private/
+secrets/
+firmware/
+*.log
+
+# Gitignore is not a security boundary: scan tracked history and release
+# artifacts for excluded material before any visibility change.
