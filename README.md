@@ -54,6 +54,8 @@ Sources and community resources: [boot9strap](https://github.com/SciresM/boot9st
 
 See [upstream pins](docs/UPSTREAMS.md), [dependencies](docs/DEPENDENCIES.md), [third-party notices](THIRD_PARTY_NOTICES.md), and [file-by-file license audit](docs/LICENSE_AUDIT.md).
 
+**Note for reviewers:** the linked `RetroBones/3DSux` development repository is currently **private**. These links do not yet satisfy public-release source-code obligations. Release-specific code and patches must be made accessible to the recipients under their applicable licenses before any GPL-covered binary distribution.
+
 ## Releases and installation
 
 There are **no installation instructions or release images in this repository yet**. Public beta publication will require reproducible source/build manifests, complete binary/source-license compliance, safe installation and recovery documentation, and verified hardware tests. See [review checklist](docs/RELEASE_CHECKLIST.md).
