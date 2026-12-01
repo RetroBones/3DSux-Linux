@@ -5,6 +5,8 @@
 
 **Native Void Linux for the New Nintendo 3DS XL (RED-001)**
 
+[![Ko-fi](https://img.shields.io/badge/Support%20me%20on%20Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/retrobones)
+
 > **Pre-beta / private publication staging repository.** No public release or installable beta is available here yet. Content is undergoing technical, legal and license review. **Do not flash development artifacts to a console.**
 
 3DSux is an experimental native GNU/Linux port for Nintendo's **New Nintendo 3DS XL (RED-001)**, using a modified Nintendo 3DS Linux kernel and a **Void Linux armv6l / glibc** userspace. Linux runs on the console's ARM11 processors; it is **not an emulator**.
