@@ -5,7 +5,8 @@
 
 <h2 align="center">3DSux-Linux</h2>
 
-<p align="center"><strong>Native Void Linux on the New Nintendo 3DS XL</strong></p>
+<p align="center"><strong>Native Void Linux • Built-in Wi-Fi • XBPS Package Management</strong></p>
+<p align="center">On the New Nintendo 3DS XL</p>
 
 <p align="center">
   <a href="https://youtu.be/V6cufwLho88"><img alt="Watch the teaser on YouTube" src="https://img.shields.io/badge/Watch%20the%20teaser-YouTube-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white"></a>
@@ -15,6 +16,24 @@
 3DSux is an experimental project bringing a native GNU/Linux desktop to Nintendo's handheld console. It runs **Void Linux directly on the New Nintendo 3DS XL's ARM11 hardware** — no emulator, no remote desktop.
 
 This is the official release repository for 3DSux. The first public beta is in development.
+
+## More than a Linux boot demo
+
+The focus of 3DSux is a usable Linux system, not just getting a kernel to boot. Two of its most important achievements are bringing the console's own wireless hardware online and running a persistent, network-connected Void Linux installation with its native package manager.
+
+### Built-in Wi-Fi — Atheros AR6014G-AL1C
+
+The New Nintendo 3DS XL's internal **Atheros AR6014G-AL1C** wireless chip works under Linux using a modified `ath6kl` driver and the SDIO interface. Development has demonstrated firmware loading, WPA2 association, DHCP/IPv4, DNS, bidirectional TCP traffic and authenticated SSH on real hardware. Networking has also been demonstrated with all four ARM11 cores online.
+
+No external Wi-Fi adapter or host-computer network bridge is needed for this tested connection. The required proprietary wireless firmware is obtained locally from the owner's console material and is not distributed with the project. Some Wi-Fi configurations and long-running stability still need validation.
+
+### A real Void Linux installation — XBPS
+
+Rather than being limited to a fixed, minimal demo root filesystem, 3DSux runs **Void Linux armv6l/glibc** as a persistent operating system on an ext4 SD-card partition, with **runit** as its init system and **XBPS** as its native package manager.
+
+DNS, HTTPS and XBPS repository synchronization have been verified during development, including the native Void boot path. This provides a foundation for installing and managing compatible ARMv6 packages through the standard Void package-management tools (`xbps-install`, `xbps-query`, `xbps-remove`), without rebuilding an entire Linux image for each application. Package availability and application compatibility depend on the target architecture, hardware and eventual beta configuration.
+
+Together, integrated Wi-Fi and a persistent, package-managed userspace are central to the project: a handheld Linux system that can be used, extended and administered on the console itself.
 
 ## First look
 
@@ -28,10 +47,10 @@ The following milestones have been demonstrated during development on physical N
 
 | Feature | Development status |
 | --- | --- |
-| Native Linux | Void Linux (armv6l, glibc), runit and XBPS |
+| **Void Linux / XBPS** | Persistent native armv6l/glibc userspace, runit and verified XBPS repository synchronization |
 | CPU | Four ARM11 cores demonstrated in bounded SMP tests |
 | Storage | Persistent ext4 SD-card filesystem; SD read/write via ARM9/PXI |
-| Networking | Wi-Fi (WPA2), DHCP and SSH demonstrated; some configurations still need validation |
+| **Built-in Wi-Fi** | Atheros AR6014G-AL1C, modified ath6kl/SDIO, WPA2, DHCP, DNS and SSH demonstrated |
 | Desktop | Xorg, framebuffer graphics, JWM and XTerm |
 | Controls | Circle Pad, C-Stick, D-pad and selected buttons |
 | Recovery | Separate Buildroot rescue environment |
@@ -77,7 +96,7 @@ If you enjoy unusual Linux ports and want to support the work, you can [buy me a
 | Linux kernel and 3DS hardware support | [linux-3ds/linux](https://github.com/linux-3ds/linux), [niazlv/linux](https://github.com/niazlv/linux) |
 | ARM9 service firmware | [arm9linuxfw](https://github.com/linux-3ds/arm9linuxfw) |
 | Linux boot payload | [firm_linux_loader](https://github.com/linux-3ds/firm_linux_loader) |
-| Userspace | [Void Linux](https://voidlinux.org/) |
+| Userspace and packages | [Void Linux](https://voidlinux.org/), [XBPS](https://github.com/void-linux/xbps), runit |
 | Desktop | [X.Org](https://www.x.org/), [JWM](https://joewing.net/projects/jwm/), XTerm |
 | Graphics research | [Mesa](https://www.mesa3d.org/) |
 | Recovery environment | [Buildroot](https://buildroot.org/) |
