@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
 # Third-party acknowledgements and license notices
 
-**Staging document — pending release-specific manifest.** Copyright © 2026 RetroBones for this document only.
+**Pre-beta document — pending release-specific manifest.** Copyright © 2026 RetroBones for this document only.
 
 The 3DSux-Linux distribution is assembled from multiple separately copyrighted projects. **No single license applies automatically to the whole distribution.** Where third-party source or binaries are shipped, retain their actual copyright notices, SPDX identifiers and complete applicable license texts; this summary is not a replacement.
 
@@ -12,7 +12,7 @@ The 3DSux-Linux distribution is assembled from multiple separately copyrighted p
 | FIRM Linux loader | https://github.com/linux-3ds/firm_linux_loader | GPL-2.0-or-later as stated in original README | Patched boot component |
 | ARM9 Linux firmware | https://github.com/linux-3ds/arm9linuxfw | GPLv2 as stated in README; no confirmed 'or later' permission | Patched ARM9 service firmware |
 | Mesa / Gallium | https://www.mesa3d.org/ | Predominantly MIT; individual components/files differ | Source framework; pinned Mesa 26.2.3 |
-| 3DSux PICA200 driver source | https://github.com/RetroBones/3DSux/tree/feature/pica200-mesa-driver/mesa/pica200 | **MIT** (12 inspected files) | Experimental local driver; not yet imported |
+| 3DSux PICA200 driver source | Private development source (release export pending) | **MIT** (12 inspected files) | Experimental local driver; not yet imported |
 | Void Linux | https://voidlinux.org/ | Per-package licenses | ARMv6 userspace |
 | runit, XBPS, glibc | Their individual projects | Per-package licenses | Void userspace |
 | X.Org, fbdev, JWM, XTerm | Their individual projects | Per-component licenses | Desktop stack |

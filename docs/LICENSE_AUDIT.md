@@ -85,5 +85,5 @@ Linux kernel-wide terms are **GPL-2.0-only WITH Linux-syscall-note where applica
 - https://github.com/linux-3ds/arm9linuxfw/blob/206978444c04c65d1fc9e5a841196f7bd1623926/README.md
 - https://github.com/linux-3ds/arm9linuxfw/blob/206978444c04c65d1fc9e5a841196f7bd1623926/LICENSE.txt
 - https://docs.mesa3d.org/license.html
-- https://github.com/RetroBones/3DSux/tree/feature/pica200-mesa-driver/mesa/pica200
+- Private development evidence: `RetroBones/3DSux`, branch `feature/pica200-mesa-driver`, path `mesa/pica200/` (authorized access required; not a public source-distribution link).
 - https://www.gnu.org/licenses/gpl-faq.en.html

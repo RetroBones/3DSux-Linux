@@ -3,7 +3,18 @@
 
 Copyright © 2026 RetroBones (this document).
 
-**Everything below is a gate, not a statement that it has been completed.** The GitHub repository must stay **PRIVATE** until its owner explicitly authorizes publication.
+**Everything below is a gate, not a statement that it has been completed.** The repository remains private until its owner explicitly authorizes a visibility change. Publishing a documentation-only preview is distinct from releasing an installable beta.
+
+## Documentation-only preview
+
+- [ ] Review the public-facing README, teaser link and feature claims.
+- [ ] Inspect all tracked files, Git history and available repository assets for private or non-redistributable material before changing visibility.
+- [ ] Confirm that the preview contains no installation images or misleading download claims.
+- [ ] Obtain explicit owner approval for the visibility change.
+
+## Installable beta
+
+All applicable gates below must pass before distributing the beta, even if the documentation-only preview is already public.
 
 - [ ] Obtain independent technical review of this staging README and factual feature claims.
 - [ ] Obtain independent legal/license review of [LICENSE_AUDIT.md](LICENSE_AUDIT.md), including GPLv2-only/ GPLv3 compatibility and PICA200 MIT provenance.
@@ -18,7 +29,7 @@ Copyright © 2026 RetroBones (this document).
 - [ ] Verify known-good Nintendo original boot and 3DSux/Linux fallback on actual RED-001 after candidate installation.
 - [ ] Add usable build/source provenance metadata to released images (`/etc/3dsux-release` or analogous), with accurate modification and distributor information.
 - [ ] Check binary artifacts, third-party notices and required source-distribution methods **as delivered to users**.
-- [ ] Tag a signed/checksummed versioned beta release and publish only when all gates pass.
+- [ ] Tag a signed/checksummed versioned beta release and distribute it only when all applicable beta gates pass.
 
 No guarantee is claimed for Old 3DS or New 3DS non-XL variants without their own tests.
 

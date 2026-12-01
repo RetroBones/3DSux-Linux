@@ -1,79 +1,102 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
 <!-- Copyright 2026 RetroBones (this README only) -->
 
-# 3DSux-Linux
+<h1 align="center">COMING SOON!</h1>
 
-**Native Void Linux for the New Nintendo 3DS XL (RED-001)**
+<h2 align="center">3DSux-Linux</h2>
 
-[![Ko-fi](https://img.shields.io/badge/Support%20me%20on%20Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/retrobones)
+<p align="center"><strong>Native Void Linux on the New Nintendo 3DS XL</strong></p>
 
-> **Pre-beta / private publication staging repository.** No public release or installable beta is available here yet. Content is undergoing technical, legal and license review. **Do not flash development artifacts to a console.**
+<p align="center">
+  <a href="https://youtu.be/V6cufwLho88"><img alt="Watch the teaser on YouTube" src="https://img.shields.io/badge/Watch%20the%20teaser-YouTube-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white"></a>
+  <a href="https://ko-fi.com/retrobones"><img alt="Support 3DSux on Ko-fi" src="https://img.shields.io/badge/Support%20me%20on%20Ko--fi-FF5E5B?style=for-the-badge&amp;logo=ko-fi&amp;logoColor=white"></a>
+</p>
 
-3DSux is an experimental native GNU/Linux port for Nintendo's **New Nintendo 3DS XL (RED-001)**, using a modified Nintendo 3DS Linux kernel and a **Void Linux armv6l / glibc** userspace. Linux runs on the console's ARM11 processors; it is **not an emulator**.
+3DSux is an experimental project bringing a native GNU/Linux desktop to Nintendo's handheld console. It runs **Void Linux directly on the New Nintendo 3DS XL's ARM11 hardware** — no emulator, no remote desktop.
 
-The goal is a usable, independently bootable Linux system with working storage, Wi-Fi, terminal and graphical desktop, and ultimately native acceleration via a PICA200 Mesa/Gallium driver.
+This is the official release repository for 3DSux. The first public beta is in development.
 
-## Verified development milestones
+## First look
 
-The separate [3DSux development repository](https://github.com/RetroBones/3DSux) documents physical RED-001 test results for:
+[**Watch the first 3DSux teaser on YouTube**](https://youtu.be/V6cufwLho88)
 
-- persistent Void Linux on an ext4 SD partition, **runit** and **XBPS**;
-- four ARM11 CPU cores (bounded SMP testing);
-- SD read/write through the ARM9/PXI bridge;
-- Atheros AR6014 Wi-Fi, WPA2, DHCP/IP and SSH;
-- Xorg/fbdev with a lightweight **JWM** desktop and XTerm;
-- input from Circle Pad, C-Stick, D-pad and selected buttons;
-- a separate Buildroot rescue environment.
+The video shows the JWM desktop and Fastfetch running on a real New Nintendo 3DS XL. It is a preview of the development system, not footage of a finished beta or a demonstration of hardware-accelerated graphics.
 
-**These are development milestones, not a promise that a distributable image has passed beta acceptance.** Some Wi-Fi configurations and longer-running system behaviors still require validation. Other hardware features (including audio and cameras) are not claimed to be supported.
+## What's working so far?
 
-## Graphics
+The following milestones have been demonstrated during development on physical New Nintendo 3DS XL hardware (RED-001):
 
-**PICA200 Mesa/Gallium: work in progress; not yet a general-purpose GPU driver.** Several narrowly scoped hardware tests and Mesa CPU-side integrations have been completed, but reusable GPU memory lifetime, safe submission and end-to-end OpenGL/GLX rendering are **not** currently established for the public beta. No release is planned until the relevant safety and acceptance criteria are met.
+| Feature | Development status |
+| --- | --- |
+| Native Linux | Void Linux (armv6l, glibc), runit and XBPS |
+| CPU | Four ARM11 cores demonstrated in bounded SMP tests |
+| Storage | Persistent ext4 SD-card filesystem; SD read/write via ARM9/PXI |
+| Networking | Wi-Fi (WPA2), DHCP and SSH demonstrated; some configurations still need validation |
+| Desktop | Xorg, framebuffer graphics, JWM and XTerm |
+| Controls | Circle Pad, C-Stick, D-pad and selected buttons |
+| Recovery | Separate Buildroot rescue environment |
+| GPU acceleration | Experimental PICA200 Mesa/Gallium driver in development |
+
+These are development milestones, not a finalized compatibility or release feature list.
+
+## The PICA200 GPU
+
+One of the main goals is native hardware acceleration through Mesa/Gallium. Narrow hardware tests and CPU-side driver integration have already been completed. Safe GPU submission, memory ownership and reuse, and end-to-end accelerated OpenGL/GLX rendering still need to be established.
+
+The desktop shown in the teaser uses framebuffer graphics. A working desktop does not mean the GPU driver is finished.
 
 ## Hardware compatibility
 
-Current physical validation target: **New Nintendo 3DS XL (RED-001)**. The common device-tree file `nintendo3ds_ktr.dtb` covers the New 3DS family; this does **not** mean that KTR-001 or Old 3DS devices have been physically tested by 3DSux.
+Development and physical testing currently target the **New Nintendo 3DS XL (RED-001)**. Other New Nintendo 3DS models and the original Nintendo 3DS family have not been validated by this project. Audio and cameras are not claimed to be supported.
 
-## Boot chain and homebrew ecosystem
+The tested boot setup uses boot9strap and Luma3DS with a modified Linux FIRM loader. GodMode9 is optional for maintenance and recovery; the Homebrew Launcher is not a Linux runtime requirement.
 
-The tested development setup uses **boot9strap** and **Luma3DS** as part of its firmware/payload boot chain, with a modified [firm_linux_loader](https://github.com/linux-3ds/firm_linux_loader) FIRM payload. [GodMode9](https://github.com/d0k3/GodMode9) is useful for maintenance/recovery but is **not** a runtime requirement of the Linux userspace. The Homebrew Launcher is **not** a prerequisite for native Void Linux.
+## Download and installation
 
-Sources and community resources: [boot9strap](https://github.com/SciresM/boot9strap), [Luma3DS](https://github.com/LumaTeam/Luma3DS), [3dbrew](https://www.3dbrew.org/wiki/Main_Page), and [3DS Hacks Guide](https://3ds.hacks.guide/). These tools and communities remain independent of 3DSux.
+**No public beta, downloadable installation image or final installation instructions are available yet.** There is no announced release date.
 
-## Core software and origins
+When the beta is ready, this repository will provide versioned downloads, supported hardware information, installation and recovery instructions, checksums, and the required source and license information.
 
-| Layer | Basis / role |
+- [GitHub Releases](https://github.com/RetroBones/3DSux-Linux/releases) — future official downloads.
+- [Installation status](docs/INSTALL.md) — prerequisites and current limitations.
+
+Please do not install raw development images or diagnostic builds as a substitute for the beta.
+
+## Stay updated
+
+If you want to follow the project, star this repository or use **Watch → Custom → Releases** on GitHub to receive release notifications once it is public.
+
+If you enjoy unusual Linux ports and want to support the work, you can [buy me a coffee on Ko-fi](https://ko-fi.com/retrobones). Donations are entirely optional and do not purchase early access.
+
+## Built on open-source software
+
+3DSux builds on the work of many independent projects:
+
+| Component | Upstream project |
 | --- | --- |
-| Linux kernel/BSP | [linux-3ds/linux](https://github.com/linux-3ds/linux), [niazlv/linux](https://github.com/niazlv/linux) |
-| ARM9 service firmware | [linux-3ds/arm9linuxfw](https://github.com/linux-3ds/arm9linuxfw) |
-| Linux FIRM loader | [linux-3ds/firm_linux_loader](https://github.com/linux-3ds/firm_linux_loader) |
-| Userland | [Void Linux](https://voidlinux.org/) armv6l, glibc, runit, XBPS |
-| Desktop | Xorg, fbdev, JWM, XTerm |
-| Remote access | OpenSSH (Void); Dropbear (Buildroot recovery) |
-| GPU stack | [Mesa 3D](https://www.mesa3d.org/) 26.2.3 + experimental PICA200 Gallium code |
-| Recovery | [Buildroot](https://buildroot.org/) |
+| Linux kernel and 3DS hardware support | [linux-3ds/linux](https://github.com/linux-3ds/linux), [niazlv/linux](https://github.com/niazlv/linux) |
+| ARM9 service firmware | [arm9linuxfw](https://github.com/linux-3ds/arm9linuxfw) |
+| Linux boot payload | [firm_linux_loader](https://github.com/linux-3ds/firm_linux_loader) |
+| Userspace | [Void Linux](https://voidlinux.org/) |
+| Desktop | [X.Org](https://www.x.org/), [JWM](https://joewing.net/projects/jwm/), XTerm |
+| Graphics research | [Mesa](https://www.mesa3d.org/) |
+| Recovery environment | [Buildroot](https://buildroot.org/) |
+| Boot and maintenance | [boot9strap](https://github.com/SciresM/boot9strap), [Luma3DS](https://github.com/LumaTeam/Luma3DS), [GodMode9](https://github.com/d0k3/GodMode9) |
 
-See [upstream pins](docs/UPSTREAMS.md), [dependencies](docs/DEPENDENCIES.md), [third-party notices](THIRD_PARTY_NOTICES.md), and [file-by-file license audit](docs/LICENSE_AUDIT.md).
+Special thanks to the Nintendo 3DS homebrew community, [3dbrew](https://www.3dbrew.org/wiki/Main_Page) and the [3DS Hacks Guide](https://3ds.hacks.guide/) community.
 
-**Note for reviewers:** the linked `RetroBones/3DSux` development repository is currently **private**. These links do not yet satisfy public-release source-code obligations. Release-specific code and patches must be made accessible to the recipients under their applicable licenses before any GPL-covered binary distribution.
+For more technical background, see the [upstream baselines](docs/UPSTREAMS.md), [dependency inventory](docs/DEPENDENCIES.md) and [release checklist](docs/RELEASE_CHECKLIST.md). Development takes place separately; the exact release source manifest will be provided with the beta.
 
-## Releases and installation
+## Licensing
 
-There are **no installation instructions or release images in this repository yet**. Public beta publication will require reproducible source/build manifests, complete binary/source-license compliance, safe installation and recovery documentation, and verified hardware tests. See [review checklist](docs/RELEASE_CHECKLIST.md).
+3DSux is a collection of independently licensed components. The [repository license](LICENSE) applies to explicitly marked, independently authored GPL-3.0-or-later materials; it does not replace the licenses of upstream software. Commercial use, modification and redistribution are permitted according to each component's applicable terms.
 
-## Licensing, commercial use and source availability
+See [third-party notices](THIRD_PARTY_NOTICES.md) and the [preliminary license audit](docs/LICENSE_AUDIT.md). Release-specific source, notices and build information must be available to recipients as required by the applicable licenses.
 
-3DSux is intended to support commercial installation, modification, sharing and redistribution **under each component's applicable license**. The repository is a collection of independently licensed components, **not** a single work that can all be relicensed under GPLv3.
+No proprietary Nintendo firmware, NAND images, encryption keys, console secrets or extracted wireless firmware are included in this repository.
 
-For new, independently authored 3DSux materials specifically marked as such, the intended default is **GPL-3.0-or-later**; the supplied `LICENSE` contains that license. This does **not** override GPLv2 kernel/ARM9 obligations, Mesa/PICA200 files currently marked MIT, or other third-party terms. An explicit per-file SPDX identifier or upstream notice takes precedence. The existing PICA200 MIT license does not guarantee copyleft for downstream modifications.
+---
 
-Redistributors of GPL-covered binaries must provide corresponding source to recipients as their applicable GPL terms require. GPL does **not** necessarily require public worldwide GitHub publication of every privately made change. Commercial installers are welcome; source identification and build provenance are strongly encouraged, and an enforceable provenance requirement remains subject to legal review.
+Developed by [RetroBones](https://github.com/RetroBones).
 
-**No proprietary Nintendo firmware, NAND images, encryption keys, console secrets or extracted wireless firmware are included.**
-
-## Credit and independence
-
-Project: [RetroBones](https://github.com/RetroBones). Thanks to the maintainers and contributors of every project listed above. Nintendo and related marks belong to their owners. 3DSux is an independent homebrew/Linux project and is **not affiliated with or endorsed by Nintendo, Void Linux or upstream maintainers**.
-
-This staging README will be updated to reflect the **actual** first beta build, its exact components and verified scope.
+3DSux is an independent homebrew/Linux project and is not affiliated with or endorsed by Nintendo, Void Linux or other upstream projects. Nintendo and related trademarks belong to their respective owners.
