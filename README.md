@@ -9,6 +9,11 @@
 <p align="center">On the New Nintendo 3DS XL</p>
 
 <p align="center">
+  <img src="assets/3DSux-screenshot.png" alt="3DSux running Void Linux with JWM and Fastfetch on a New Nintendo 3DS XL" width="600">
+</p>
+<p align="center"><em>Native Void Linux with JWM and Fastfetch, captured on real hardware.</em></p>
+
+<p align="center">
   <a href="https://youtu.be/V6cufwLho88"><img alt="Watch the teaser on YouTube" src="https://img.shields.io/badge/Watch%20the%20teaser-YouTube-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white"></a>
   <a href="https://ko-fi.com/retrobones"><img alt="Support 3DSux on Ko-fi" src="https://img.shields.io/badge/Support%20me%20on%20Ko--fi-FF5E5B?style=for-the-badge&amp;logo=ko-fi&amp;logoColor=white"></a>
 </p>
