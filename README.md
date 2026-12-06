@@ -22,7 +22,7 @@
 
 This is the official release repository for 3DSux. The first public release (Alpha 1) is in preparation.
 
-## More than a Linux boot demo
+## Key features
 
 The focus of 3DSux is a usable Linux system, not just getting a kernel to boot. Two of its most important achievements are bringing the console's own wireless hardware online and running a persistent, network-connected Void Linux installation with its native package manager.
 
@@ -36,17 +36,11 @@ No external Wi-Fi adapter or host-computer network bridge is needed for this tes
 
 Rather than being limited to a fixed, minimal demo root filesystem, 3DSux runs **Void Linux armv6l/glibc** as a persistent operating system on an ext4 SD-card partition, with **runit** as its init system and **XBPS** as its native package manager.
 
-DNS, HTTPS and XBPS repository synchronization have been verified during development, including the native Void boot path. This provides a foundation for installing and managing compatible ARMv6 packages through the standard Void package-management tools (`xbps-install`, `xbps-query`, `xbps-remove`), without rebuilding an entire Linux image for each application. Package availability and application compatibility depend on the target architecture, hardware and eventual beta configuration.
+DNS, HTTPS and XBPS repository synchronization have been verified during development, including the native Void boot path. This provides a foundation for installing and managing compatible ARMv6 packages through the standard Void package-management tools (`xbps-install`, `xbps-query`, `xbps-remove`), without rebuilding an entire Linux image for each application. Package availability and application compatibility depend on the ARMv6 architecture and hardware limitations.
 
-Together, integrated Wi-Fi and a persistent, package-managed userspace are central to the project: a handheld Linux system that can be used, extended and administered on the console itself.
+The teaser above shows the development desktop on real hardware, using framebuffer graphics rather than hardware-accelerated rendering.
 
-## First look
-
-[**Watch the first 3DSux teaser on YouTube**](https://youtu.be/V6cufwLho88)
-
-The video shows the JWM desktop and Fastfetch running on a real New Nintendo 3DS XL. It is a preview of the development system, not footage of a finished beta or a demonstration of hardware-accelerated graphics.
-
-## What's working so far?
+## Features and current status
 
 The following milestones have been demonstrated during development on physical New Nintendo 3DS XL hardware (RED-001):
 
@@ -58,33 +52,31 @@ The following milestones have been demonstrated during development on physical N
 | **Built-in Wi-Fi** | Atheros AR6014G-AL1C, modified ath6kl/SDIO, WPA2, DHCP, DNS and SSH demonstrated |
 | Desktop | Xorg, framebuffer graphics, JWM and XTerm |
 | Controls | Circle Pad, C-Stick, D-pad and selected buttons |
-| Recovery | Separate Buildroot rescue environment |
-| GPU acceleration | Experimental PICA200 Mesa/Gallium driver in development |
+| Recovery | Separate Buildroot rescue environment used during development |
+| GPU acceleration | Experimental PICA200 Mesa/Gallium driver; not included in Alpha 1 |
 
-These are development milestones, not a finalized compatibility or release feature list.
+These are demonstrated development milestones, not a guarantee of functionality on every device or a final Alpha 1 feature list.
 
 ## The PICA200 GPU
 
-One of the main goals is native hardware acceleration through Mesa/Gallium. Narrow hardware tests and CPU-side driver integration have already been completed. Safe GPU submission, memory ownership and reuse, and end-to-end accelerated OpenGL/GLX rendering still need to be established.
-
-The desktop shown in the teaser uses framebuffer graphics. A working desktop does not mean the GPU driver is finished.
+Native PICA200 acceleration through Mesa/Gallium is a separate development goal. **Alpha 1 uses framebuffer graphics and does not include the experimental accelerated GPU driver.** Hardware-accelerated OpenGL/GLX rendering is not yet supported by 3DSux.
 
 ## Hardware compatibility
 
-Development and physical testing currently target the **New Nintendo 3DS XL (RED-001)**. Other New Nintendo 3DS models and the original Nintendo 3DS family have not been validated by this project. Audio and cameras are not claimed to be supported.
+Physical testing has been performed only on a **European New Nintendo 3DS XL (RED-001)**. No region-specific restriction is expected, but other regions and hardware models have not been tested. See the [disclaimer](#disclaimer) below for details. Audio and camera support are not claimed.
 
 The tested boot setup uses boot9strap and Luma3DS with a modified Linux FIRM loader. GodMode9 is optional for maintenance and recovery; the Homebrew Launcher is not a Linux runtime requirement.
 
 ## Download and installation
 
-**No public beta, downloadable installation image or final installation instructions are available yet.** There is no announced release date.
+**Alpha 1 has not been released yet.** There is no announced release date.
 
-When the beta is ready, this repository will provide versioned downloads, supported hardware information, installation and recovery instructions, checksums, and the required source and license information.
+Official downloads, installation and recovery instructions, checksums, and matching source and license information will be provided when Alpha 1 is released.
 
 - [GitHub Releases](https://github.com/RetroBones/3DSux-Linux/releases) — future official downloads.
 - [Installation status](docs/INSTALL.md) — prerequisites and current limitations.
 
-Please do not install raw development images or diagnostic builds as a substitute for the beta.
+Do not install raw development images or diagnostic builds as a substitute for an official release.
 
 ## Stay updated
 
@@ -113,7 +105,7 @@ If you enjoy unusual Linux ports and want to support the work, you can [buy me a
 
 Special thanks to the Nintendo 3DS homebrew community, [3dbrew](https://www.3dbrew.org/wiki/Main_Page) and the [3DS Hacks Guide](https://3ds.hacks.guide/) community.
 
-For more technical background, see the [upstream baselines](docs/UPSTREAMS.md), [dependency inventory](docs/DEPENDENCIES.md) and [release checklist](docs/RELEASE_CHECKLIST.md). Development takes place separately. See the [Alpha 1 candidate package and license inventory](docs/ALPHA1_PACKAGE_LICENSES.md) for all 200 retained Void packages. The corresponding source archive is being reviewed and will be made available with the approved release.
+For technical background, see the [upstream baselines](docs/UPSTREAMS.md), [dependency inventory](docs/DEPENDENCIES.md) and [Alpha 1 candidate package and license inventory](docs/ALPHA1_PACKAGE_LICENSES.md). Development takes place separately.
 
 ## Licensing
 
@@ -129,6 +121,12 @@ Developed by [RetroBones](https://github.com/RetroBones).
 
 3DSux is an independent homebrew/Linux project and is not affiliated with or endorsed by Nintendo, Void Linux or other upstream projects. Nintendo and related trademarks belong to their respective owners.
 
-**Disclaimer — Use at your own risk.** 3DSux is experimental software provided "as is", without warranty of any kind. To the fullest extent permitted by applicable law, the developer and contributors accept no liability for any damage, hardware or software malfunction, bricking, data loss, loss of functionality or other consequences arising from the installation, use or attempted use of 3DSux or its associated tools and instructions. Users are responsible for backing up their data before proceeding.
+## Disclaimer
 
-**Security notice — Legacy software.** Due to hardware compatibility requirements, 3DSux uses outdated software components, including a legacy Linux kernel, which may contain known or undiscovered security vulnerabilities and may no longer receive upstream security updates. Security patches, ongoing maintenance and protection against security threats are not guaranteed. Users are responsible for assessing these risks, securing their devices and networks, applying available updates, and exercising appropriate caution when installing software, handling sensitive data or connecting the device to untrusted networks or the Internet. 3DSux is not recommended for security-critical use. To the fullest extent permitted by applicable law, the developer and contributors accept no liability for security breaches, unauthorized access, data compromise or other security-related damage arising from the use of 3DSux.
+**Hardware and region compatibility.** 3DSux has been tested only on a European New Nintendo 3DS XL (RED-001). There is no known reason for 3DSux itself to be region-locked, but compatibility with consoles from other regions has not been verified. Users may also try 3DSux on other Nintendo 3DS family models at their own risk; these models have not been tested, and no guarantee of successful installation, booting or functionality is given. Use the boot setup appropriate to your console model and region.
+
+**Use at your own risk.** 3DSux is experimental software provided "as is", without warranty of any kind. To the fullest extent permitted by applicable law, the developer and contributors accept no liability for any damage, hardware or software malfunction, bricking, data loss, loss of functionality or other consequences arising from the installation, use or attempted use of 3DSux or its associated tools and instructions. Users are responsible for backing up their data before proceeding.
+
+## Security notice
+
+**Legacy software.** Due to hardware compatibility requirements, 3DSux uses outdated software components, including a legacy Linux kernel, which may contain known or undiscovered security vulnerabilities and may no longer receive upstream security updates. Security patches, ongoing maintenance and protection against security threats are not guaranteed. Users are responsible for assessing these risks, securing their devices and networks, applying available updates, and exercising appropriate caution when installing software, handling sensitive data or connecting the device to untrusted networks or the Internet. 3DSux is not recommended for security-critical use. To the fullest extent permitted by applicable law, the developer and contributors accept no liability for security breaches, unauthorized access, data compromise or other security-related damage arising from the use of 3DSux.

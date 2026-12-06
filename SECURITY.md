@@ -2,15 +2,15 @@
 
 ## Supported Versions
 
-3DSux-Linux is currently under active development. The first public beta has not yet been released.
+3DSux-Linux is currently under active development. The first public release (Alpha 1) has not yet been released.
 
 | Version | Security Support |
 | --- | --- |
-| Upcoming public beta | Pending release |
+| Alpha 1 | Pending release; no guaranteed security support |
 | Pre-release development builds | Not supported |
 | Experimental and diagnostic builds | Not supported |
 
-A supported-version list will be established once the first public release becomes available.
+3DSux uses a legacy Linux kernel and other older components. Security updates and ongoing maintenance are not guaranteed. It is not recommended for security-critical use; see the [security notice](README.md#security-notice).
 
 ## Reporting a Vulnerability
 

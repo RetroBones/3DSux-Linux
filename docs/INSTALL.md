@@ -3,10 +3,16 @@
 
 Copyright © 2026 RetroBones (this document).
 
-**No public beta or installation package has been released.** Official downloads will appear on the [GitHub Releases page](https://github.com/RetroBones/3DSux-Linux/releases) when ready. There is no announced release date. Do not substitute raw development patches, experimental boot images or test runners for tested installation media.
+**Alpha 1 has not been released yet.** Official downloads and the complete installation guide will be available on the [GitHub Releases page](https://github.com/RetroBones/3DSux-Linux/releases) when ready. There is no announced release date.
 
-The reference hardware is the **New Nintendo 3DS XL (RED-001)** with an existing boot9strap/Luma3DS setup. A standalone Void Linux root filesystem requires access to console storage through the Linux boot stack; GodMode9 is an optional maintenance/recovery utility, not the Linux init system.
+## Before installing
 
-A real first-beta installation guide must document compatible firmware/boot setup, verified SD layout, backups, hardware compatibility, checksums, first boot, recovery and restoration of the Nintendo boot path. It must also explain locally extracted Wi-Fi firmware requirements without redistributing Nintendo-owned data.
+- The tested reference hardware is a European New Nintendo 3DS XL (RED-001). Other regions and models are unverified; see the [compatibility disclaimer](../README.md#disclaimer).
+- A working boot9strap/Luma3DS setup is required for the tested boot path. Follow the [3DS Hacks Guide](https://3ds.hacks.guide/) for console-specific preparation.
+- Use a separate, sufficiently large SD card for the Linux installation. Keep your original SD card and back up any data on the installation card before formatting.
+- Proprietary Wi-Fi firmware is not distributed with 3DSux. It must be obtained locally from your own console material if Wi-Fi is required.
+- GodMode9 is optional for maintenance and recovery.
 
-Follow [3DS Hacks Guide](https://3ds.hacks.guide/) for community firmware preparation background. 3DSux is independent of that guide.
+Do not use raw development images, experimental boot payloads or diagnostic builds as substitutes for official installation media. Read the release-specific instructions, checksums, known limitations and recovery procedure before installing.
+
+3DSux is independent of the 3DS Hacks Guide and is provided without warranty.

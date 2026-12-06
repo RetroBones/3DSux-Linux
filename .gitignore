@@ -1,4 +1,4 @@
-# No upstream sources/build products or firmware in the publication staging repo.
+# No upstream sources/build products or firmware in the release repository.
 upstream/
 artifacts/
 build/
@@ -35,4 +35,4 @@ firmware/
 *.log
 
 # Gitignore is not a security boundary: scan tracked history and release
-# artifacts for excluded material before any visibility change.
+# artifacts for excluded material before publication.
