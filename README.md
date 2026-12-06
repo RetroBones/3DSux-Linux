@@ -71,10 +71,10 @@ The tested boot setup uses boot9strap and Luma3DS with a modified Linux FIRM loa
 
 **Alpha 1 has not been released yet.** There is no announced release date.
 
-Official downloads, installation and recovery instructions, checksums, and matching source and license information will be provided when Alpha 1 is released.
+The complete installation guide is available now. Downloadable installation media, checksums, and matching source and license information will be provided when Alpha 1 is released.
 
-- [GitHub Releases](https://github.com/RetroBones/3DSux-Linux/releases) — future official downloads.
-- [Installation status](docs/INSTALL.md) — prerequisites and current limitations.
+- [Installation guide](docs/INSTALL.md) — download and extraction, prerequisites, installation, first boot and recovery.
+- [GitHub Releases](https://github.com/RetroBones/3DSux-Linux/releases) — official distribution downloads once released.
 
 Do not install raw development images or diagnostic builds as a substitute for an official release.
 
