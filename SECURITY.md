@@ -2,11 +2,11 @@
 
 ## Supported Versions
 
-3DSux-Linux is currently under active development. The first public release (Alpha 1) has not yet been released.
+3DSux-Linux is an experimental project under active development. [Alpha 1](https://github.com/RetroBones/3DSux-Linux/releases/tag/alpha1) is the first public pre-release.
 
 | Version | Security Support |
 | --- | --- |
-| Alpha 1 | Pending release; no guaranteed security support |
+| Alpha 1 | Public experimental pre-release; no guaranteed security support |
 | Pre-release development builds | Not supported |
 | Experimental and diagnostic builds | Not supported |
 

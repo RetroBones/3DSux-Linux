@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
 # Third-party acknowledgements and license notices
 
-**Alpha 1 preparation — updated 2026-12-06.** Candidate-level credits and license information; final release-specific notice bundle remains under review. Copyright © 2026 RetroBones for this document only.
+**Alpha 1 — updated 2026-12-07.** Credits and license information for the released distribution. The matching source archive and [release-specific declaration](https://github.com/RetroBones/3DSux-Linux/releases/download/alpha1/ALPHA1-SOURCE-AND-LICENSES.md) are available alongside the binary on the [Alpha 1 release page](https://github.com/RetroBones/3DSux-Linux/releases/tag/alpha1). Historical evidence limitations remain documented. Copyright © 2026 RetroBones for this document only.
 
 The 3DSux-Linux distribution is assembled from multiple separately copyrighted projects. **No single license applies automatically to the whole distribution.** Where third-party source or binaries are shipped, retain their actual copyright notices, SPDX identifiers and complete applicable license texts; this summary is not a replacement.
 

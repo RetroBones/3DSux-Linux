@@ -1,9 +1,9 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
-# Dependencies and roles (Alpha 1 candidate)
+# Dependencies and roles (Alpha 1)
 
 Copyright © 2026 RetroBones (this document).
 
-**Do not use this as a sufficient build manifest.** The [candidate package and license inventory](ALPHA1_PACKAGE_LICENSES.md) lists all 200 retained XBPS packages. The release-specific source and build manifest is still under review.
+**Do not use this as a sufficient build manifest.** The [package and license inventory](ALPHA1_PACKAGE_LICENSES.md) lists all 200 retained XBPS packages. See the [published source archive](https://github.com/RetroBones/3DSux-Linux/releases/download/alpha1/3DSux-Alpha1-sources.tar.gz) and [release-specific source correspondence](https://github.com/RetroBones/3DSux-Linux/releases/download/alpha1/ALPHA1-SOURCE-AND-LICENSES.md) for build information and evidence limits.
 
 | Type | Component | Necessary for |
 | --- | --- | --- |
@@ -16,7 +16,7 @@ Copyright © 2026 RetroBones (this document).
 | Wi-Fi configuration | Adapted wifi-config (R079), standalone dialog 1.3.20260107_1 | Local WPA2 configuration via terminal/JWM |
 | Early userspace | Debian BusyBox static armel 1:1.35.0-4+deb12u1+b1 | Initramfs utilities |
 | Desktop | Xorg + patched fbdev, JWM, XTerm | Framebuffer GUI |
-| Void SSH | OpenSSH | Remote access |
+| Void SSH | OpenSSH | Remote access demonstrated in development; SSH disabled in Alpha 1 |
 | Recovery SSH | Dropbear | Buildroot rescue |
 | Recovery environment | Buildroot | Separate development maintenance/recovery environment; not part of the current Alpha 1 source archive |
 | Experimental GPU | Mesa 26.2.3; PICA200 Gallium source | Development only; excluded from Alpha 1 |

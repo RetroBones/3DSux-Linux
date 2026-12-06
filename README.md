@@ -1,9 +1,9 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
 <!-- Copyright 2026 RetroBones (this README only) -->
 
-<h1 align="center">COMING SOON!</h1>
+<h1 align="center">3DSux-Linux</h1>
 
-<h2 align="center">3DSux-Linux</h2>
+<p align="center"><strong>Alpha 1 — available now</strong></p>
 
 <p align="center"><strong>Native Void Linux • Built-in Wi-Fi • XBPS Package Management</strong></p>
 <p align="center">On the New Nintendo 3DS XL</p>
@@ -14,13 +14,14 @@
 <p align="center"><em>Native Void Linux with JWM and Fastfetch, captured on real hardware.</em></p>
 
 <p align="center">
+  <a href="https://github.com/RetroBones/3DSux-Linux/releases/tag/alpha1"><img alt="Download Alpha 1" src="https://img.shields.io/badge/Download-Alpha%201-238636?style=for-the-badge&amp;logo=github"></a>
   <a href="https://youtu.be/V6cufwLho88"><img alt="Watch the teaser on YouTube" src="https://img.shields.io/badge/Watch%20the%20teaser-YouTube-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white"></a>
   <a href="https://ko-fi.com/retrobones"><img alt="Support 3DSux on Ko-fi" src="https://img.shields.io/badge/Support%20me%20on%20Ko--fi-FF5E5B?style=for-the-badge&amp;logo=ko-fi&amp;logoColor=white"></a>
 </p>
 
 3DSux is an experimental project bringing a native GNU/Linux desktop to Nintendo's handheld console. It runs **Void Linux directly on the New Nintendo 3DS XL's ARM11 hardware** — no emulator, no remote desktop.
 
-This is the official release repository for 3DSux. The first public release (Alpha 1) is in preparation.
+This is the official release repository for 3DSux. The first public release, [Alpha 1](https://github.com/RetroBones/3DSux-Linux/releases/tag/alpha1), is available now as an experimental pre-release.
 
 ## Key features
 
@@ -55,7 +56,7 @@ The following milestones have been demonstrated during development on physical N
 | Recovery | Separate Buildroot rescue environment used during development |
 | GPU acceleration | Experimental PICA200 Mesa/Gallium driver; not included in Alpha 1 |
 
-These are demonstrated development milestones, not a guarantee of functionality on every device or a final Alpha 1 feature list.
+Alpha 1 includes the persistent Void Linux system, framebuffer desktop, local input controls and optional Wi-Fi configuration. The table also records development milestones, not guarantees on every device. SSH is disabled in Alpha 1; the separate development rescue environment is not shipped.
 
 ## The PICA200 GPU
 
@@ -69,18 +70,36 @@ The tested boot setup uses boot9strap and Luma3DS with a modified Linux FIRM loa
 
 ## Download and installation
 
-**Alpha 1 has not been released yet.** There is no announced release date.
+**[Read the complete installation guide](docs/INSTALL.md) before installing.** Alpha 1 is available as a public pre-release. A Linux computer, a separate SD card (8 GB minimum, 16 GB or larger recommended) and a console with boot9strap are required.
 
-The complete installation guide is available now. Downloadable installation media, checksums, and matching source and license information will be provided when Alpha 1 is released.
+| Download | Purpose | Size |
+| --- | --- | ---: |
+| [**3DSux-Alpha1.tar.gz**](https://github.com/RetroBones/3DSux-Linux/releases/download/alpha1/3DSux-Alpha1.tar.gz) | Linux distribution and installer | 144 MB |
+| [3DSux-Alpha1-sources.tar.gz](https://github.com/RetroBones/3DSux-Linux/releases/download/alpha1/3DSux-Alpha1-sources.tar.gz) | Matching source code and build information | 1.41 GB |
+| [ALPHA1-SOURCE-AND-LICENSES.md](https://github.com/RetroBones/3DSux-Linux/releases/download/alpha1/ALPHA1-SOURCE-AND-LICENSES.md) | License declaration and source correspondence | |
+| [SHA256SUMS](https://github.com/RetroBones/3DSux-Linux/releases/download/alpha1/SHA256SUMS) | SHA-256 checksums | |
 
-- [Installation guide](docs/INSTALL.md) — download and extraction, prerequisites, installation, first boot and recovery.
-- [GitHub Releases](https://github.com/RetroBones/3DSux-Linux/releases) — official distribution downloads once released.
+Download the distribution and checksum file into the same directory on your Linux computer. Read the accompanying source and license declaration. The source archive is not required for installation.
 
-Do not install raw development images or diagnostic builds as a substitute for an official release.
+```sh
+sha256sum --ignore-missing -c SHA256SUMS
+```
+
+Only proceed if the downloaded distribution reports `OK` in the checksum check. Then extract and run the installer as a regular user:
+
+```sh
+tar -xzf 3DSux-Alpha1.tar.gz
+cd 3DSux-Alpha1
+sh install.sh
+```
+
+The installer will repartition the selected SD card after confirmation; preserve your original card. See the [installation guide](docs/INSTALL.md) for all prerequisites and numbered steps. Do not download GitHub's automatically generated source-code ZIP or tarball as the installation package.
+
+[Release page and all assets](https://github.com/RetroBones/3DSux-Linux/releases/tag/alpha1) · [All releases](https://github.com/RetroBones/3DSux-Linux/releases)
 
 ## Stay updated
 
-If you want to follow the project, star this repository or use **Watch → Custom → Releases** on GitHub to receive release notifications once it is public.
+If you want to follow the project, star this repository or use **Watch → Custom → Releases** on GitHub to receive notifications about future releases.
 
 If you enjoy unusual Linux ports and want to support the work, you can [buy me a coffee on Ko-fi](https://ko-fi.com/retrobones). Donations are entirely optional and do not purchase early access.
 
@@ -105,13 +124,13 @@ If you enjoy unusual Linux ports and want to support the work, you can [buy me a
 
 Special thanks to the Nintendo 3DS homebrew community, [3dbrew](https://www.3dbrew.org/wiki/Main_Page) and the [3DS Hacks Guide](https://3ds.hacks.guide/) community.
 
-For technical background, see the [upstream baselines](docs/UPSTREAMS.md), [dependency inventory](docs/DEPENDENCIES.md) and [Alpha 1 candidate package and license inventory](docs/ALPHA1_PACKAGE_LICENSES.md). Development takes place separately.
+For technical background, see the [upstream baselines](docs/UPSTREAMS.md), [dependency inventory](docs/DEPENDENCIES.md) and [Alpha 1 package and license inventory](docs/ALPHA1_PACKAGE_LICENSES.md). Development takes place separately.
 
 ## Licensing
 
 3DSux is a collection of independently licensed components. The [repository license](LICENSE) applies to explicitly marked, independently authored GPL-3.0-or-later materials, including the exact file list in the [Alpha 1 code licensing and source correspondence declaration](docs/ALPHA1-SOURCE-AND-LICENSES.md); it does not replace the licenses of upstream software. Commercial use, modification and redistribution are permitted according to each component's applicable terms.
 
-See [third-party credits and notices](THIRD_PARTY_NOTICES.md), the [Alpha 1 package license inventory](docs/ALPHA1_PACKAGE_LICENSES.md) and the [license audit](docs/LICENSE_AUDIT.md). The GPL-3.0-or-later policy is retained for explicitly marked independent 3DSux materials; Linux kernel derivatives and other upstream components retain their applicable terms. The experimental PICA200 driver is not part of Alpha 1. Release-specific source, notices and build information must be available to recipients as required by the applicable licenses. The final R094 source archive and matching binary are staged for release; see the release-specific declaration for exact identity, build guidance and remaining evidence limits.
+See [third-party credits and notices](THIRD_PARTY_NOTICES.md), the [Alpha 1 package license inventory](docs/ALPHA1_PACKAGE_LICENSES.md) and the [license audit](docs/LICENSE_AUDIT.md). The GPL-3.0-or-later policy is retained for explicitly marked independent 3DSux materials; Linux kernel derivatives and other upstream components retain their applicable terms. The experimental PICA200 driver is not part of Alpha 1. Release-specific source, notices and build information must be available to recipients as required by the applicable licenses. The matching R094 source archive and R095 release-specific license/source correspondence declaration are published alongside the distribution; see the download links above for exact identity, build guidance and remaining evidence limits.
 
 No proprietary Nintendo firmware, NAND images, encryption keys, console secrets or extracted wireless firmware are included in this repository.
 

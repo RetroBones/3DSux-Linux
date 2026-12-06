@@ -1,17 +1,21 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
-# Alpha 1 release readiness
+# Alpha 1 release status
 
 Copyright © 2026 RetroBones (this document).
 
-Alpha 1 is the first planned public release. The experimental PICA200 accelerated driver is excluded. Documentation, host-side verification and testing on physical hardware are separate from release approval.
+**Published 2026-12-07 (EET)** as an experimental public pre-release: [Alpha 1](https://github.com/RetroBones/3DSux-Linux/releases/tag/alpha1). The experimental PICA200 accelerated driver is excluded.
 
-Before distributing the installable release:
+## Recorded release evidence
 
-- Verify the final installation artifacts and SHA-256 checksums.
-- Test installation, Linux boot, normal Nintendo boot and recovery on the reference hardware.
-- Provide installation instructions, backup and recovery guidance, and known limitations.
-- Supply matching corresponding source, applicable license texts, copyright and modification notices, and required build and installation information. The [Alpha 1 release-specific file license declaration and binary/source correspondence](ALPHA1-SOURCE-AND-LICENSES.md) must accompany the actual archives; confirm its delivery and any remaining concrete source/notice gaps. See the [license audit](LICENSE_AUDIT.md), [package inventory](ALPHA1_PACKAGE_LICENSES.md) and [third-party notices](../THIRD_PARTY_NOTICES.md).
-- Ensure no proprietary Nintendo or wireless firmware, credentials, keys, console-specific or other private material is included.
-- Publish versioned, checksummed release artifacts only after final approval.
+- R093.1 final physical installation: user-confirmed. Earlier development testing demonstrated Nintendo boot and recovery on the reference hardware; no new recovery test is implied here.
+- R094 distribution and source archives: host packaging and readback passed.
+- R095: exact distribution/source-file correspondence, explicit project code licensing, GCC recipe and BusyBox packaging checks passed.
+- Public release: all four assets uploaded, public status verified, SHA-256 digests match the accepted R094/R095 reports.
+- Installation instructions, backup and recovery guidance, known limitations: [Installation guide](INSTALL.md).
+- Source and notices: [matching source archive](https://github.com/RetroBones/3DSux-Linux/releases/download/alpha1/3DSux-Alpha1-sources.tar.gz), [release-specific license/source correspondence with readback evidence](https://github.com/RetroBones/3DSux-Linux/releases/download/alpha1/ALPHA1-SOURCE-AND-LICENSES.md), [license audit](LICENSE_AUDIT.md), [package inventory](ALPHA1_PACKAGE_LICENSES.md) and [third-party notices](../THIRD_PARTY_NOTICES.md).
 
-The reference hardware is the European New Nintendo 3DS XL (RED-001). Other models and regions remain unverified.
+## Continuing limitations
+
+The reference hardware is the European New Nintendo 3DS XL (RED-001). Other models and regions remain unverified. Proprietary Nintendo WLAN firmware is excluded from distribution and must be obtained locally from the owner's console. No new claim of comprehensive private-content or legal compliance review is made. Historical firmtool revision, generated BusyBox configuration and actual GCC build options remain documented evidence limitations. Investigate any concrete source or notice gaps and publish corrections if required.
+
+Future releases must repeat artifact verification, hardware acceptance, source/notice and private-content review, and explicit release approval.

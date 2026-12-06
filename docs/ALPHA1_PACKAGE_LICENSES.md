@@ -1,11 +1,11 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
-# Alpha 1 candidate package and license inventory
+# Alpha 1 package and license inventory
 
 Copyright © 2026 RetroBones (this document's original presentation only).
 
-**Updated 2026-12-06.** This is the actual 200-package retained XBPS inventory of the current host-verified Alpha 1 candidate, not an approved release or a complete license clearance. Package declarations below are reproduced as recorded in the candidate metadata, including custom labels and mixed license expressions. They do not supersede original source/file-level terms. See [third-party notices](../THIRD_PARTY_NOTICES.md) and [license audit](LICENSE_AUDIT.md).
+**Updated 2026-12-07.** This is the 200-package retained XBPS inventory of the published Alpha 1 distribution, not a complete license clearance. Package declarations below are reproduced as recorded in the candidate metadata, including custom labels and mixed license expressions. They do not supersede original source/file-level terms. See [third-party notices](../THIRD_PARTY_NOTICES.md) and [license audit](LICENSE_AUDIT.md).
 
-The architecture is Void Linux armv6l/glibc. 176 historical Void recipe groups and corresponding source candidates have been collected privately. The five removed firmware-related packages/metapackages are absent. Separately built components (kernel, ARM9 firmware, loader, custom fbdev, static WPA and BusyBox) are covered in the linked audit, not this XBPS table.
+The architecture is Void Linux armv6l/glibc. 176 historical Void recipe groups and mapped source inputs are delivered in the [published source archive](https://github.com/RetroBones/3DSux-Linux/releases/download/alpha1/3DSux-Alpha1-sources.tar.gz). See the [release-specific declaration](https://github.com/RetroBones/3DSux-Linux/releases/download/alpha1/ALPHA1-SOURCE-AND-LICENSES.md) for scope and evidence limits. The five removed firmware-related packages/metapackages are absent. Separately built components (kernel, ARM9 firmware, loader, custom fbdev, static WPA and BusyBox) are covered in the linked audit, not this XBPS table.
 
 | Installed package version | Declared package license |
 | --- | --- |

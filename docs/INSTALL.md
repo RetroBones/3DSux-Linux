@@ -6,14 +6,18 @@ Follow the numbered steps below. The step numbers match the English-language ins
 
 ## Download and extract
 
-Download 3DSux Alpha 1 from the official [GitHub Releases page](https://github.com/RetroBones/3DSux-Linux/releases).
+Download 3DSux Alpha 1 from the official [Alpha 1 release page](https://github.com/RetroBones/3DSux-Linux/releases/tag/alpha1).
 
-- [3DSux-Linux — official project repository](https://github.com/RetroBones/3DSux-Linux)
-- [3DSux-Linux — official distribution downloads](https://github.com/RetroBones/3DSux-Linux/releases)
+| Download | Purpose | Size |
+| --- | --- | ---: |
+| [**3DSux-Alpha1.tar.gz**](https://github.com/RetroBones/3DSux-Linux/releases/download/alpha1/3DSux-Alpha1.tar.gz) | Linux distribution and installer | 144 MB |
+| [3DSux-Alpha1-sources.tar.gz](https://github.com/RetroBones/3DSux-Linux/releases/download/alpha1/3DSux-Alpha1-sources.tar.gz) | Matching source code and build information | 1.41 GB |
+| [ALPHA1-SOURCE-AND-LICENSES.md](https://github.com/RetroBones/3DSux-Linux/releases/download/alpha1/ALPHA1-SOURCE-AND-LICENSES.md) | License declaration and source correspondence | |
+| [SHA256SUMS](https://github.com/RetroBones/3DSux-Linux/releases/download/alpha1/SHA256SUMS) | SHA-256 checksums | |
 
-Open the Alpha 1 release and download `3DSux-Alpha1.tar.gz` from its **Assets** section. This archive contains both the Linux distribution and the installer. Do not select GitHub's automatically generated **Source code (zip)** or **Source code (tar.gz)** archives: they are not the installable distribution.
+Download the distribution archive and checksum file. Read the accompanying source/license declaration. The matching source archive is available without charge but is not required for installation. Do not select GitHub's automatically generated **Source code (zip)** or **Source code (tar.gz)** archives: they are not the installable distribution.
 
-If the release includes a separate `SHA256SUMS` file, download it into the same directory and verify the archive before extraction:
+Save `SHA256SUMS` in the same directory as the distribution and verify the archive before extraction:
 
 ```bash
 sha256sum --ignore-missing -c SHA256SUMS
@@ -28,7 +32,7 @@ tar -xzf 3DSux-Alpha1.tar.gz
 cd 3DSux-Alpha1
 ```
 
-Keep the installer and the included distribution files together. No separate Linux image, Git clone or kernel build is required. After checking the prerequisites below, launch the installer as described in step 01. If the installable release is not yet listed on GitHub, wait for the official release rather than downloading a development build.
+Keep the installer and the included distribution files together. No separate Linux image, Git clone or kernel build is required. After checking the prerequisites below, launch the installer as described in step 01.
 
 ## 00 – Prerequisites
 

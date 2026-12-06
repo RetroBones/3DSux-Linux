@@ -3,7 +3,7 @@
 
 Copyright © 2026 RetroBones (this document).
 
-These are **observed development pins and selected Alpha 1 source baselines**, not a complete release source manifest. Copies of the upstream sources are **not included** in this staging repository.
+These are **observed development pins and selected Alpha 1 source baselines**, not a complete release source manifest. Upstream sources and release-specific build inputs are delivered in the [Alpha 1 source archive](https://github.com/RetroBones/3DSux-Linux/releases/download/alpha1/3DSux-Alpha1-sources.tar.gz), not stored directly in the Git repository. See the [release-specific correspondence](https://github.com/RetroBones/3DSux-Linux/releases/download/alpha1/ALPHA1-SOURCE-AND-LICENSES.md).
 
 | Component | Source | Revision / archive | Role |
 | --- | --- | --- | --- |
@@ -21,7 +21,7 @@ These are **observed development pins and selected Alpha 1 source baselines**, n
 
 Source: development repo `docs/UPSTREAMS.md`, inspected 2026-10-25. Each upstream update must be consciously versioned; do not replace fixed IDs with floating branch names in a reproducible release.
 
-**Alpha 1 status (2026-12-06):** the 200-package [candidate inventory](ALPHA1_PACKAGE_LICENSES.md), 176 historical Void source recipes, kernel patch sequence/configuration and separately built component sources have been collected privately. The kernel baseline above corrects the former invalid 41-character pin. The exact release source export, final installation prerequisites and notice review are still pending. Mesa GPU patch sequences are for a later release.
+**Alpha 1 status (2026-12-07):** the 200-package [inventory](ALPHA1_PACKAGE_LICENSES.md), 176 historical Void recipe groups, kernel patch sequence/configuration and separately built component sources are mapped in the published R094 archive. The R095 companion documents the final delta and remaining historical build-provenance limits. The kernel baseline above corrects the former invalid 41-character pin. Mesa GPU patch sequences are for a later release.
 
 Related community references: [boot9strap](https://github.com/SciresM/boot9strap), [Luma3DS](https://github.com/LumaTeam/Luma3DS), [GodMode9](https://github.com/d0k3/GodMode9), [3dbrew](https://www.3dbrew.org/wiki/Main_Page) and [3DS Hacks Guide](https://3ds.hacks.guide/).
 
