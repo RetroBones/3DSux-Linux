@@ -127,3 +127,5 @@ No proprietary Nintendo firmware, NAND images, encryption keys, console secrets 
 Developed by [RetroBones](https://github.com/RetroBones).
 
 3DSux is an independent homebrew/Linux project and is not affiliated with or endorsed by Nintendo, Void Linux or other upstream projects. Nintendo and related trademarks belong to their respective owners.
+
+**Disclaimer — Use at your own risk.** 3DSux is experimental software provided "as is", without warranty of any kind. To the fullest extent permitted by applicable law, the developer and contributors accept no liability for any damage, hardware or software malfunction, bricking, data loss, loss of functionality or other consequences arising from the installation, use or attempted use of 3DSux or its associated tools and instructions. Users are responsible for backing up their data before proceeding.
