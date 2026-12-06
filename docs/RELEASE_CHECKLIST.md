@@ -1,9 +1,9 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
-# First public beta — review gates
+# First public release — review gates
 
 Copyright © 2026 RetroBones (this document).
 
-**Everything below is a gate, not a statement that it has been completed.** The repository remains private until its owner explicitly authorizes a visibility change. Publishing a documentation-only preview is distinct from releasing an installable beta.
+**Publishing documentation is distinct from releasing installable software.** The first candidate is Alpha 1. The source review archive and package inventory have been assembled and host-checked; the following outstanding gates remain applicable before binary publication. Do not change visibility or publish binaries without explicit owner approval.
 
 ## Documentation-only preview
 
@@ -12,17 +12,18 @@ Copyright © 2026 RetroBones (this document).
 - [ ] Confirm that the preview contains no installation images or misleading download claims.
 - [ ] Obtain explicit owner approval for the visibility change.
 
-## Installable beta
+## Installable Alpha 1
 
 All applicable gates below must pass before distributing the beta, even if the documentation-only preview is already public.
 
 - [ ] Obtain independent technical review of this staging README and factual feature claims.
-- [ ] Obtain independent legal/license review of [LICENSE_AUDIT.md](LICENSE_AUDIT.md), including GPLv2-only/ GPLv3 compatibility and PICA200 MIT provenance.
-- [ ] Decide driver licensing prospectively with confirmed ownership; do not silently rewrite upstream or old MIT notice history.
-- [ ] Select the exact tested RED-001 kernel/loader/ARM9/Mesa/recovery/rootfs commits and SHA-256 values.
-- [ ] Resolve the GPU memory lifetime and submission safety gate and physically test the beta candidate, without promoting host PASS to hardware PASS.
+- [ ] Review [LICENSE_AUDIT.md](LICENSE_AUDIT.md), GPLv2-only/GPLv3 compatibility, exact corresponding source and third-party notice scope. Existing GPL-3.0-or-later policy for independently authored, explicitly marked materials is retained.
+- [ ] Preserve upstream licenses and file-specific notices; confirm licensing scope of newly exported independent code.
+- [ ] Confirm the exact final RED-001 kernel/loader/ARM9/rootfs artifacts and SHA-256 values against the host-checked candidate, then physically test the final candidate without promoting host PASS to hardware PASS.
+- [ ] Verify Alpha 1 excludes the experimental PICA200 accelerated driver. GPU submission and MIT driver provenance gates remain applicable to a later GPU-enabled release, not Alpha 1.
 - [ ] Build the release image reproducibly from known versions with a firmware-free redistributable component set.
-- [ ] Produce installed XBPS manifest, transitive source and license inventory, corresponding sources/build scripts, and required complete license/attribution notices.
+- [x] Assemble host-checked candidate package/source inventory and private source review archive (200 packages, 1,104 archive files).
+- [ ] Finalize the matching source/build scripts, transitive license scope, and complete required license/attribution notices as delivered to users.
 - [ ] **Export release-corresponding code, patches and scripts from the PRIVATE development repo** to a source location that satisfies every distributed component's license; private GitHub links alone are insufficient for public binary recipients.
 - [ ] Check for Nintendo firmware, NAND, wireless firmware, encryption keys, Wi-Fi credentials, SSH private keys, local captures, device IDs, proprietary disassembly and other private material.
 - [ ] Complete safe installation, boot configuration, backups, rollback, recovery and known-limitations documentation.

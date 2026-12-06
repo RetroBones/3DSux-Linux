@@ -20,7 +20,7 @@
 
 3DSux is an experimental project bringing a native GNU/Linux desktop to Nintendo's handheld console. It runs **Void Linux directly on the New Nintendo 3DS XL's ARM11 hardware** — no emulator, no remote desktop.
 
-This is the official release repository for 3DSux. The first public beta is in development.
+This is the official release repository for 3DSux. The first public release (Alpha 1) is in preparation.
 
 ## More than a Linux boot demo
 
@@ -100,22 +100,25 @@ If you enjoy unusual Linux ports and want to support the work, you can [buy me a
 | --- | --- |
 | Linux kernel and 3DS hardware support | [linux-3ds/linux](https://github.com/linux-3ds/linux), [niazlv/linux](https://github.com/niazlv/linux) |
 | ARM9 service firmware | [arm9linuxfw](https://github.com/linux-3ds/arm9linuxfw) |
-| Linux boot payload | [firm_linux_loader](https://github.com/linux-3ds/firm_linux_loader) |
+| Linux boot payload | [firm_linux_loader](https://github.com/linux-3ds/firm_linux_loader), ChaN's [FatFs](https://elm-chan.org/fsw/ff/) |
 | Userspace and packages | [Void Linux](https://voidlinux.org/), [XBPS](https://github.com/void-linux/xbps), runit |
-| Desktop | [X.Org](https://www.x.org/), [JWM](https://joewing.net/projects/jwm/), XTerm |
-| Graphics research | [Mesa](https://www.mesa3d.org/) |
+| Desktop | [X.Org](https://www.x.org/), [xf86-video-fbdev](https://gitlab.freedesktop.org/xorg/driver/xf86-video-fbdev), [JWM](https://joewing.net/projects/jwm/), XTerm |
+| Early userspace and Wi-Fi authentication | [BusyBox](https://busybox.net/), [wpa_supplicant](https://w1.fi/wpa_supplicant/) |
+| Build and runtime libraries | [GNU Project](https://www.gnu.org/), [Newlib](https://sourceware.org/newlib/), [Debian](https://www.debian.org/), [Ubuntu](https://ubuntu.com/), [libxcrypt](https://github.com/besser82/libxcrypt) |
+| Fonts and image libraries | [DejaVu Fonts](https://dejavu-fonts.github.io/), [FreeType](https://freetype.org/), [libjpeg-turbo](https://libjpeg-turbo.org/), libpng, LibTIFF |
+| Graphics research (not included as an accelerated driver in Alpha 1) | [Mesa](https://www.mesa3d.org/) |
 | Recovery environment | [Buildroot](https://buildroot.org/) |
 | Boot and maintenance | [boot9strap](https://github.com/SciresM/boot9strap), [Luma3DS](https://github.com/LumaTeam/Luma3DS), [GodMode9](https://github.com/d0k3/GodMode9) |
 
 Special thanks to the Nintendo 3DS homebrew community, [3dbrew](https://www.3dbrew.org/wiki/Main_Page) and the [3DS Hacks Guide](https://3ds.hacks.guide/) community.
 
-For more technical background, see the [upstream baselines](docs/UPSTREAMS.md), [dependency inventory](docs/DEPENDENCIES.md) and [release checklist](docs/RELEASE_CHECKLIST.md). Development takes place separately; the exact release source manifest will be provided with the beta.
+For more technical background, see the [upstream baselines](docs/UPSTREAMS.md), [dependency inventory](docs/DEPENDENCIES.md) and [release checklist](docs/RELEASE_CHECKLIST.md). Development takes place separately. See the [Alpha 1 candidate package and license inventory](docs/ALPHA1_PACKAGE_LICENSES.md) for all 200 retained Void packages. The corresponding source archive is being reviewed and will be made available with the approved release.
 
 ## Licensing
 
 3DSux is a collection of independently licensed components. The [repository license](LICENSE) applies to explicitly marked, independently authored GPL-3.0-or-later materials; it does not replace the licenses of upstream software. Commercial use, modification and redistribution are permitted according to each component's applicable terms.
 
-See [third-party notices](THIRD_PARTY_NOTICES.md) and the [preliminary license audit](docs/LICENSE_AUDIT.md). Release-specific source, notices and build information must be available to recipients as required by the applicable licenses.
+See [third-party credits and notices](THIRD_PARTY_NOTICES.md), the [Alpha 1 package license inventory](docs/ALPHA1_PACKAGE_LICENSES.md) and the [license audit](docs/LICENSE_AUDIT.md). The GPL-3.0-or-later policy is retained for explicitly marked independent 3DSux materials; Linux kernel derivatives and other upstream components retain their applicable terms. The experimental PICA200 driver is not part of Alpha 1. Release-specific source, notices and build information must be available to recipients as required by the applicable licenses. The current source archive is a private review candidate, not an approved download.
 
 No proprietary Nintendo firmware, NAND images, encryption keys, console secrets or extracted wireless firmware are included in this repository.
 

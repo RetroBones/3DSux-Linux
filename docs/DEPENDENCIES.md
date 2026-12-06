@@ -1,9 +1,9 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
-# Dependencies and roles (pre-beta inventory)
+# Dependencies and roles (Alpha 1 candidate)
 
 Copyright © 2026 RetroBones (this document).
 
-**Do not use this as a sufficient build manifest.** The authoritative package/version list must be generated from the actual first-beta root filesystem, kernel/build inputs and compiled images.
+**Do not use this as a sufficient build manifest.** The [candidate package and license inventory](ALPHA1_PACKAGE_LICENSES.md) lists all 200 retained XBPS packages. The release-specific source and build manifest is still under review.
 
 | Type | Component | Necessary for |
 | --- | --- | --- |
@@ -12,12 +12,13 @@ Copyright © 2026 RetroBones (this document).
 | ARM9 service | Patched arm9linuxfw | SD/PXI hardware service used by system |
 | Bootloader | Patched firm_linux_loader FIRM payload | Launch Linux |
 | Reference console boot setup | boot9strap, Luma3DS | Previously tested payload loading chain |
-| Network | Modified ath6kl / AR6014 firmware; WPA2/DHCP | Wi-Fi connectivity; proprietary firmware must be obtained locally |
+| Network | Modified ath6kl / AR6014 firmware; static wpa_supplicant 2.12; WPA2/DHCP | Wi-Fi connectivity; proprietary firmware must be obtained locally |
+| Early userspace | Debian BusyBox static armel 1:1.35.0-4+deb12u1+b1 | Initramfs utilities |
 | Desktop | Xorg + patched fbdev, JWM, XTerm | Framebuffer GUI |
 | Void SSH | OpenSSH | Remote access |
 | Recovery SSH | Dropbear | Buildroot rescue |
-| Recovery environment | Buildroot | Maintenance and recovery |
-| Experimental GPU | Mesa 26.2.3; PICA200 Gallium source | Development only; no public GPU feature claim yet |
+| Recovery environment | Buildroot | Separate development maintenance/recovery environment; not part of the current Alpha 1 source archive |
+| Experimental GPU | Mesa 26.2.3; PICA200 Gallium source | Development only; excluded from Alpha 1 |
 | Maintenance tool | GodMode9 | Optional; not used by Linux userspace |
 | Community reference | 3dbrew, 3DS Hacks Guide | Research / preparation documentation, not runtime dependency |
 
@@ -25,11 +26,11 @@ Copyright © 2026 RetroBones (this document).
 
 **Known host tools appearing in development scripts:** Git, Bash, Python 3, Podman, Debian container, GNU make, ARM cross-compilers, Meson/Ninja, and TuxSH firmtool (depending on which component is built). Host tool versions and full prerequisites must be pinned and verified per published release build.
 
-## Mandatory first-beta manifests
+## Mandatory release manifests
 
 1. Full XBPS package list: name, version, architecture, installed files where appropriate, package license.
 2. All software built outside XBPS: exact source revision, compile/link flags, applied patches, toolchain, source license.
-3. Buildroot initramfs package manifest and licenses.
+3. BusyBox initramfs and its applicable source/license manifest; Buildroot package manifest and licenses if a separate recovery image is distributed.
 4. Boot chain and firmware provenance, excluding non-redistributable blobs.
 5. Per-artifact SHA-256, verified from packaged contents.
 6. Corresponding Source and license-notice bundle.
