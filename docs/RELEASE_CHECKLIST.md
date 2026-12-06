@@ -24,6 +24,7 @@ All applicable gates below must pass before distributing the beta, even if the d
 - [ ] Build the release image reproducibly from known versions with a firmware-free redistributable component set.
 - [x] Assemble host-checked candidate package/source inventory and private source review archive (200 packages, 1,104 archive files).
 - [ ] Finalize the matching source/build scripts, transitive license scope, and complete required license/attribution notices as delivered to users.
+- [ ] Include release-matching modified wifi-config source, local launcher/integration, original copyright and AGPL notices, and matching dialog source/recipe and LGPL notices in the delivered source/notice bundle; verify both additions outside the 200-package XBPS inventory.
 - [ ] **Export release-corresponding code, patches and scripts from the PRIVATE development repo** to a source location that satisfies every distributed component's license; private GitHub links alone are insufficient for public binary recipients.
 - [ ] Check for Nintendo firmware, NAND, wireless firmware, encryption keys, Wi-Fi credentials, SSH private keys, local captures, device IDs, proprietary disassembly and other private material.
 - [ ] Complete safe installation, boot configuration, backups, rollback, recovery and known-limitations documentation.

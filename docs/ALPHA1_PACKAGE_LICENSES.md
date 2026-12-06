@@ -210,4 +210,15 @@ The architecture is Void Linux armv6l/glibc. 176 historical Void recipe groups a
 | xterm-413_1 | MIT, X11 |
 | zlib-1.4_1 | Zlib |
 
+## Additional components outside the XBPS inventory (R085)
+
+These are not counted among the 200 retained XBPS packages.
+
+| Component | License | Candidate provenance |
+| --- | --- | --- |
+| wifi-config (3DSux R079) | AGPL-3.0-or-later | Modified shell source from [upstream `042c637`](https://github.com/DennisSchulmeister/wifi-config/tree/042c637d9ba058b1031a0d57f5657901a5300f4f) plus local launcher |
+| dialog-1.3.20260107_1.armv6l | LGPL-2.1-only (Void recipe declaration) | Standalone executable from retained signed Void package; see [recipe](https://github.com/void-linux/void-packages/blob/master/srcpkgs/dialog/template) |
+
+Matching source and original notices for these additions must be included in the release-specific source and notice review. The previous 200-package inventory remains unchanged.
+
 The exact source and notice bundle must accompany the approved release as required by the applicable licenses. This table is a public inventory, not a substitute for complete license texts, copyright notices, source code, build scripts or installation information.

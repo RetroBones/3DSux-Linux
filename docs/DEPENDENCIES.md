@@ -13,6 +13,7 @@ Copyright © 2026 RetroBones (this document).
 | Bootloader | Patched firm_linux_loader FIRM payload | Launch Linux |
 | Reference console boot setup | boot9strap, Luma3DS | Previously tested payload loading chain |
 | Network | Modified ath6kl / AR6014 firmware; static wpa_supplicant 2.12; WPA2/DHCP | Wi-Fi connectivity; proprietary firmware must be obtained locally |
+| Wi-Fi configuration | Adapted wifi-config (R079), standalone dialog 1.3.20260107_1 | Local WPA2 configuration via terminal/JWM |
 | Early userspace | Debian BusyBox static armel 1:1.35.0-4+deb12u1+b1 | Initramfs utilities |
 | Desktop | Xorg + patched fbdev, JWM, XTerm | Framebuffer GUI |
 | Void SSH | OpenSSH | Remote access |

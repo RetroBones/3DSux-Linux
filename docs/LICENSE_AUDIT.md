@@ -29,6 +29,12 @@ The optional historical Linux header source version used during BusyBox's build 
 
 The source review archive is private, not yet available to recipients and not a legal or release sign-off. See [third-party notices](../THIRD_PARTY_NOTICES.md) and the [release checklist](RELEASE_CHECKLIST.md).
 
+## R085 Wi-Fi configuration additions — 2026-12-06
+
+- **wifi-config:** [Upstream](https://github.com/DennisSchulmeister/wifi-config) at `042c637d9ba058b1031a0d57f5657901a5300f4f`; original script, README and AGPL license preserved in the development repository and checked against the pinned upstream. Copyright (C) 2023 Dennis Schulmeister-Zimolong; modified 2026 for 3DSux, with AGPL-3.0-or-later SPDX and modification notice in R079. The R085 candidate installs the R079 source as `/usr/local/lib/3dsux/wifi-config-root` and a local launcher as `/usr/local/bin/wifi-config`. R082 is a separate development revision, not the R085 payload. Supply the actual release-matching script, launcher/integration source and full original license and notices.
+- **dialog:** R085 includes a standalone executable from signed Void `dialog-1.3.20260107_1.armv6l.xbps`; SHA-256 `a7a2130cf6b5809074b500b7ffa82d8f84a84d4f61f7a1279a8a7b1cdb199998`. The [Void recipe](https://github.com/void-linux/void-packages/blob/master/srcpkgs/dialog/template) declares LGPL-2.1-only. Retain the exact source revision and recipe from saved package metadata, original notices and applicable library terms. Source/notice delivery is not yet verified.
+- These additions are separate from the previously reviewed 200 XBPS packages and private 1,104-file source archive. The existing component licensing policy is unchanged. Release-specific delivery of the new source and notices remains pending.
+
 ## Historical source review (2026-10-25)
 
 ### A. FIRM Linux loader

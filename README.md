@@ -104,6 +104,7 @@ If you enjoy unusual Linux ports and want to support the work, you can [buy me a
 | Userspace and packages | [Void Linux](https://voidlinux.org/), [XBPS](https://github.com/void-linux/xbps), runit |
 | Desktop | [X.Org](https://www.x.org/), [xf86-video-fbdev](https://gitlab.freedesktop.org/xorg/driver/xf86-video-fbdev), [JWM](https://joewing.net/projects/jwm/), XTerm |
 | Early userspace and Wi-Fi authentication | [BusyBox](https://busybox.net/), [wpa_supplicant](https://w1.fi/wpa_supplicant/) |
+| Wi-Fi configuration | [wifi-config](https://github.com/DennisSchulmeister/wifi-config) by Dennis Schulmeister-Zimolong (adapted for 3DSux), [dialog](https://invisible-island.net/dialog/) |
 | Build and runtime libraries | [GNU Project](https://www.gnu.org/), [Newlib](https://sourceware.org/newlib/), [Debian](https://www.debian.org/), [Ubuntu](https://ubuntu.com/), [libxcrypt](https://github.com/besser82/libxcrypt) |
 | Fonts and image libraries | [DejaVu Fonts](https://dejavu-fonts.github.io/), [FreeType](https://freetype.org/), [libjpeg-turbo](https://libjpeg-turbo.org/), libpng, LibTIFF |
 | Graphics research (not included as an accelerated driver in Alpha 1) | [Mesa](https://www.mesa3d.org/) |
