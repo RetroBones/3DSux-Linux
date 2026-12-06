@@ -3,9 +3,13 @@
 
 Copyright © 2026 RetroBones (this document).
 
-**Last updated:** 2026-12-06  
+**Last updated:** 2026-12-07  
 **Evidence:** Alpha 1 installer/source review, plus historical GPU-branch inspection.  
 **Status:** Preliminary source-review only. **NOT a legal sign-off**, complete transitive license inventory, or release authorization.
+
+## Final Alpha 1 release correspondence — 2026-12-07
+
+The R094 distribution and source archives were staged and both uploaded archive digests match the accepted host report. The release-specific [code licensing and binary/source correspondence declaration](ALPHA1-SOURCE-AND-LICENSES.md) explicitly marks the original installer, mapper and listed project sources GPL-3.0-or-later, identifies each final shipped component, records the unpinned historical firmtool invocation, Debian BusyBox packaging/configuration inputs, and the exact Void GCC runtime recipe/ARMv6 hard-float choices. The earlier baseline review below is historical; the final R094 source delta and source mapping are controlling for changed components. Physical installation has been user-confirmed. Remaining evidence limitations are stated in the declaration, not silently closed. The draft is not yet a public release.
 
 ## Alpha 1 candidate evidence — 2026-12-06
 
