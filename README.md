@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="https://github.com/RetroBones/3DSux-Linux/releases/tag/alpha1"><img alt="Download Alpha 1" src="https://img.shields.io/badge/Download-Alpha%201-238636?style=for-the-badge&amp;logo=github"></a>
-  <a href="https://youtu.be/V6cufwLho88"><img alt="Watch the teaser on YouTube" src="https://img.shields.io/badge/Watch%20the%20teaser-YouTube-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white"></a>
+  <a href="https://youtu.be/sxpR_emFOuo"><img alt="Watch the video on YouTube" src="https://img.shields.io/badge/Watch%20the%20video-YouTube-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white"></a>
   <a href="https://ko-fi.com/retrobones"><img alt="Support 3DSux on Ko-fi" src="https://img.shields.io/badge/Support%20me%20on%20Ko--fi-FF5E5B?style=for-the-badge&amp;logo=ko-fi&amp;logoColor=white"></a>
 </p>
 
@@ -39,7 +39,7 @@ Rather than being limited to a fixed, minimal demo root filesystem, 3DSux runs *
 
 DNS, HTTPS and XBPS repository synchronization have been verified during development, including the native Void boot path. This provides a foundation for installing and managing compatible ARMv6 packages through the standard Void package-management tools (`xbps-install`, `xbps-query`, `xbps-remove`), without rebuilding an entire Linux image for each application. Package availability and application compatibility depend on the ARMv6 architecture and hardware limitations.
 
-The teaser above shows the development desktop on real hardware, using framebuffer graphics rather than hardware-accelerated rendering.
+The Alpha 1 desktop uses framebuffer graphics rather than hardware-accelerated rendering.
 
 ## Features and current status
 
